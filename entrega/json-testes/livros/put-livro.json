@@ -1,0 +1,8 @@
+curl -X PUT http://rm566548-aci-biblioteca-api.canadacentral.azurecontainer.io:8080/api/livros/1 \
+  -H "Content-Type: application/json" \
+  -d '{
+    "titulo": "Dom Casmurro - Edicao Especial",
+    "autor": "George",
+    "isbn": "9788535902778",
+    "quantidadeDisponivel": 
+  }'

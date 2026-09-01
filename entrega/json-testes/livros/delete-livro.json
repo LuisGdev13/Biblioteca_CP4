@@ -1,0 +1,1 @@
+curl -X DELETE http://rm566548-aci-biblioteca-api.canadacentral.azurecontainer.io:8080/api/livros/1
