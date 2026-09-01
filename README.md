@@ -2,6 +2,7 @@
 
 Este projeto consiste em uma API Java (Spring Boot) integrada a um banco de dados MySQL rodando em containers no **Azure Container Instances (ACI)** com suporte à **persistência de dados via Azure Storage Account (File Share)**.
 
+Arquivos **JSON**, **SCRIPT** e **DDL** estão na pasta **Entrega**
 ---
 
 ## 👥 Integrantes do Grupo Petcare360
